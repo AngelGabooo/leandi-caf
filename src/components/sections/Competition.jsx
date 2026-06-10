@@ -42,7 +42,7 @@ const Competition = () => {
   ];
 
   const advantages = [
-    { icon: <Shield />, title: 'Certificación SCA Oficial', desc: 'Algoritmo entrenado con estándares internacionales' },
+    // ELIMINADO: el de Certificación SCA Oficial
     { icon: <Smartphone />, title: '100% Accesible', desc: 'Funciona offline en campo sin internet' },
     { icon: <DollarSign />, title: 'Costo Cero', desc: 'LLM local sin costos de API - ¡Freemium real!' },
     { icon: <Zap />, title: 'Resultados Instantáneos', desc: 'Análisis en menos de 2 segundos' },
@@ -132,7 +132,7 @@ const Competition = () => {
               {[
                 { feature: 'Tiempo de análisis', traditional: '3-7 días', other: '5-10 min', us: '⚡ < 2 segundos' },
                 { feature: 'Costo por análisis', traditional: '$500-1500', other: '$50-200', us: '💰 $0 (plan básico)' },
-                { feature: 'Certificación SCA', traditional: '✓ Oficial', other: '✗ No certificado', us: '✓ Estimación validada' },
+                { feature: 'Precisión de evaluación', traditional: '✓ Alta (catador experto)', other: '✗ Baja (manual)', us: '✓ IA entrenada' },
                 { feature: 'Funciona offline', traditional: '✗ No', other: '✗ Requiere internet', us: '✓ Sí (LLM local)' },
                 { feature: 'Recomendaciones IA', traditional: '✗ No', other: '✗ Solo conteo', us: '✓ Reportes personalizados' },
                 { feature: 'Mapa de lotes', traditional: '✗ No', other: '✗ No', us: '✓ Interactivo' },
