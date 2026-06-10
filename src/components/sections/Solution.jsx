@@ -40,7 +40,7 @@ const Solution = () => {
             <span className="text-primary-500">café verde</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            CaféScore es una plataforma integral que combina visión por computadora, machine learning y LLM local.
+  Calidad en Mano es una plataforma integral que combina visión por computadora, machine learning y tecnología accesible.
           </p>
         </div>
 

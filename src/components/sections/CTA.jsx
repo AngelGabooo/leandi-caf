@@ -4,7 +4,6 @@ import { ArrowRight, Mail, Phone, MapPin, Coffee, Users, TrendingUp } from 'luci
 const CTA = () => {
   return (
     <section className="py-20 bg-gradient-to-r from-primary-600 to-primary-800 relative overflow-hidden">
-      {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
@@ -13,10 +12,10 @@ const CTA = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center animate-fade-up">
           <h2 className="text-4xl md:text-5xl font-display font-bold text-white mb-4">
-            ¿Listo para transformar tu <span className="text-primary-200">cosecha</span>?
+            <span className="text-primary-200">Calidad en Mano</span> para tu cosecha
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            Únete a la revolución digital del café en Chiapas. Miles de productores ya están mejorando sus ingresos con CaféScore.
+            Únete a la revolución digital del café en Chiapas. Miles de productores ya están mejorando sus ingresos.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -52,12 +51,12 @@ const CTA = () => {
         {/* Contacto adicional */}
         <div className="mt-16 pt-8 border-t border-white/20 text-center text-primary-100 text-sm">
           <p className="flex items-center justify-center gap-4 flex-wrap">
-            <span className="flex items-center gap-1"><Mail size={14} /> cafescore@proyecto.mx</span>
+            <span className="flex items-center gap-1"><Mail size={14} /> calidadenmano@proyecto.mx</span>
             <span className="flex items-center gap-1"><Phone size={14} /> +52 (961) 123-4567</span>
             <span className="flex items-center gap-1"><MapPin size={14} /> Tuxtla Gutiérrez, Chiapas</span>
           </p>
           <p className="mt-4 text-primary-200">
-            🌱 Transformando la cafeticultura chiapaneca con inteligencia artificial
+            🌱 Transformando la cafeticultura chiapaneca con tecnología accesible
           </p>
         </div>
       </div>

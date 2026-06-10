@@ -21,15 +21,6 @@ const Team = () => {
       color: 'from-purple-500 to-purple-600',
       achievements: ['Kaggle Competitions', 'Especialización en Scikit-Learn', 'Análisis de datasets de café']
     },
-    {
-      name: 'Martin Eduardo Estrada Garcia',
-      matricula: '231200',
-      role: 'Backend & DevOps Architect',
-      bio: 'Arquitectura SaaS, bases de datos y despliegue de infraestructura escalable. Implementa FastAPI, PostgreSQL y orquestación con Docker.',
-      icon: <Server className="w-6 h-6" />,
-      color: 'from-green-500 to-green-600',
-      achievements: ['Certificación AWS', 'Experiencia en DevOps', 'Seguridad en APIs']
-    }
   ];
 
   return (
@@ -91,7 +82,7 @@ const Team = () => {
         <div className="mt-12 bg-gradient-to-r from-primary-50 to-primary-100 rounded-2xl p-8 text-center">
           <div className="flex justify-center gap-8 flex-wrap">
             <div>
-              <div className="text-3xl font-bold text-primary-600">3</div>
+              <div className="text-3xl font-bold text-primary-600">2</div>
               <div className="text-sm text-gray-600">Integrantes</div>
             </div>
             <div>

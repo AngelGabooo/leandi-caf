@@ -1,5 +1,5 @@
 import React from 'react';
-import { Coffee, Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Github } from 'lucide-react';
+import { Mail, Phone, MapPin, Share2 } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -8,17 +8,19 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-primary-500 rounded-xl flex items-center justify-center">
-                <Coffee className="w-6 h-6 text-white" />
-              </div>
+            <div className="flex items-center gap-3 mb-4">
+              <img 
+                src="/img/logocaf.png" 
+                alt="Calidad en Mano Logo" 
+                className="w-12 h-12 object-contain"
+              />
               <span className="text-2xl font-display font-bold">
-                <span className="text-primary-500">Café</span>
-                <span>Score</span>
+                <span className="text-primary-500">Calidad en</span>
+                <span> Mano</span>
               </span>
             </div>
             <p className="text-gray-400 text-sm">
-              Sistema inteligente para la evaluación de calidad de café, democratizando el acceso a la certificación para pequeños productores de Chiapas.
+              Plataforma que democratiza la evaluación de calidad de café, permitiendo a pequeños productores de Chiapas conocer el valor real de su cosecha.
             </p>
           </div>
 
@@ -39,7 +41,7 @@ const Footer = () => {
             <h4 className="font-semibold text-lg mb-4">Contacto</h4>
             <ul className="space-y-2">
               <li className="flex items-center gap-2 text-gray-400">
-                <Mail size={18} /> cafescore@proyecto.mx
+                <Mail size={18} /> calidadenmano@proyecto.mx
               </li>
               <li className="flex items-center gap-2 text-gray-400">
                 <Phone size={18} /> +52 (961) 123-4567
@@ -55,23 +57,15 @@ const Footer = () => {
             <h4 className="font-semibold text-lg mb-4">Síguenos</h4>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 transition">
-                <Facebook size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 transition">
-                <Twitter size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 transition">
-                <Linkedin size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 transition">
-                <Github size={18} />
+                <Share2 size={18} />
               </a>
             </div>
+            <p className="text-gray-500 text-xs mt-4">Próximamente en redes sociales</p>
           </div>
         </div>
 
         <div className="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
-          <p>&copy; 2026 CaféScore. Proyecto Integrador - Noveno Semestre. Todos los derechos reservados.</p>
+          <p>&copy; 2026 Calidad en Mano. Proyecto Integrador - Noveno Semestre. Todos los derechos reservados.</p>
           <p className="mt-2">Chiapas, México - Innovación para el campo mexicano</p>
         </div>
       </div>

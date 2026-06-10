@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Coffee } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,13 +30,15 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <a href="#inicio" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-primary-500 rounded-xl flex items-center justify-center transform group-hover:scale-105 transition">
-              <Coffee className="w-6 h-6 text-white" />
-            </div>
+          <a href="#inicio" className="flex items-center gap-3 group">
+            <img 
+              src="/img/logocaf.png" 
+              alt="Calidad en Mano Logo" 
+              className="w-12 h-12 object-contain transform group-hover:scale-105 transition duration-300"
+            />
             <span className="text-2xl font-display font-bold">
-              <span className="text-primary-500">Café</span>
-              <span className="text-gray-800">Score</span>
+              <span className="text-primary-500">Calidad en</span>
+              <span className="text-gray-800"> Mano</span>
             </span>
           </a>
 
